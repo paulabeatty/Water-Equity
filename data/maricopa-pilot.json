@@ -1,0 +1,146 @@
+{
+  "pilot": "Maricopa County public water boundary pilot",
+  "snapshot": "Illustrative demonstration dataset",
+  "systems": [
+    {
+      "id": "phoenix",
+      "name": "Phoenix Water",
+      "county": "Maricopa County",
+      "population": 1634000,
+      "pwsid": "AZ0410001",
+      "activeViolations": 2,
+      "resolved12m": 3,
+      "contaminant": "Haloacetic acids",
+      "status": "Active monitoring",
+      "vulnerability": 72,
+      "riskLevel": "High",
+      "indicators": { "heat": 86, "drought": 76, "infrastructure": 55, "equity": 71 },
+      "center": [33.4484, -112.0740],
+      "geometry": [
+        [33.62, -112.32], [33.65, -112.08], [33.60, -111.86],
+        [33.48, -111.72], [33.31, -111.75], [33.22, -111.92],
+        [33.22, -112.17], [33.34, -112.34], [33.62, -112.32]
+      ]
+    },
+    {
+      "id": "mesa",
+      "name": "Mesa Water Utilities",
+      "county": "Maricopa County",
+      "population": 522000,
+      "pwsid": "AZ0410002",
+      "activeViolations": 1,
+      "resolved12m": 2,
+      "contaminant": "Total trihalomethanes",
+      "status": "Corrective action",
+      "vulnerability": 58,
+      "riskLevel": "Moderate",
+      "indicators": { "heat": 82, "drought": 68, "infrastructure": 42, "equity": 40 },
+      "center": [33.4152, -111.8315],
+      "geometry": [
+        [33.52, -111.90], [33.54, -111.70], [33.47, -111.61],
+        [33.34, -111.63], [33.29, -111.74], [33.32, -111.91],
+        [33.52, -111.90]
+      ]
+    },
+    {
+      "id": "chandler",
+      "name": "Chandler Water",
+      "county": "Maricopa County",
+      "population": 285000,
+      "pwsid": "AZ0410004",
+      "activeViolations": 0,
+      "resolved12m": 1,
+      "contaminant": "No active summary",
+      "status": "No active violations",
+      "vulnerability": 46,
+      "riskLevel": "Moderate",
+      "indicators": { "heat": 73, "drought": 64, "infrastructure": 31, "equity": 16 },
+      "center": [33.3062, -111.8413],
+      "geometry": [
+        [33.39, -111.94], [33.40, -111.78], [33.34, -111.69],
+        [33.25, -111.72], [33.20, -111.84], [33.22, -111.96],
+        [33.39, -111.94]
+      ]
+    },
+    {
+      "id": "glendale",
+      "name": "Glendale Water Services",
+      "county": "Maricopa County",
+      "population": 248000,
+      "pwsid": "AZ0410006",
+      "activeViolations": 1,
+      "resolved12m": 2,
+      "contaminant": "Nitrate",
+      "status": "Monitoring",
+      "vulnerability": 67,
+      "riskLevel": "High",
+      "indicators": { "heat": 84, "drought": 74, "infrastructure": 50, "equity": 60 },
+      "center": [33.5387, -112.1860],
+      "geometry": [
+        [33.64, -112.30], [33.65, -112.10], [33.58, -112.04],
+        [33.48, -112.08], [33.43, -112.22], [33.49, -112.35],
+        [33.64, -112.30]
+      ]
+    },
+    {
+      "id": "scottsdale",
+      "name": "Scottsdale Water",
+      "county": "Maricopa County",
+      "population": 242000,
+      "pwsid": "AZ0410007",
+      "activeViolations": 0,
+      "resolved12m": 0,
+      "contaminant": "No active summary",
+      "status": "No active violations",
+      "vulnerability": 35,
+      "riskLevel": "Low",
+      "indicators": { "heat": 69, "drought": 61, "infrastructure": 20, "equity": 10 },
+      "center": [33.4942, -111.9261],
+      "geometry": [
+        [33.68, -111.98], [33.67, -111.78], [33.55, -111.67],
+        [33.44, -111.72], [33.40, -111.88], [33.43, -112.00],
+        [33.68, -111.98]
+      ]
+    },
+    {
+      "id": "tempe",
+      "name": "Tempe Water Utilities",
+      "county": "Maricopa County",
+      "population": 184000,
+      "pwsid": "AZ0410008",
+      "activeViolations": 1,
+      "resolved12m": 1,
+      "contaminant": "Lead and copper",
+      "status": "Action level follow-up",
+      "vulnerability": 62,
+      "riskLevel": "High",
+      "indicators": { "heat": 80, "drought": 70, "infrastructure": 58, "equity": 40 },
+      "center": [33.4255, -111.9400],
+      "geometry": [
+        [33.48, -112.00], [33.48, -111.88], [33.43, -111.83],
+        [33.37, -111.87], [33.36, -111.98], [33.40, -112.03],
+        [33.48, -112.00]
+      ]
+    },
+    {
+      "id": "peoria",
+      "name": "Peoria Water Services",
+      "county": "Maricopa County",
+      "population": 194000,
+      "pwsid": "AZ0410009",
+      "activeViolations": 0,
+      "resolved12m": 1,
+      "contaminant": "No active summary",
+      "status": "No active violations",
+      "vulnerability": 51,
+      "riskLevel": "Moderate",
+      "indicators": { "heat": 78, "drought": 72, "infrastructure": 38, "equity": 16 },
+      "center": [33.5806, -112.2374],
+      "geometry": [
+        [33.72, -112.39], [33.72, -112.16], [33.64, -112.08],
+        [33.52, -112.12], [33.47, -112.27], [33.52, -112.43],
+        [33.72, -112.39]
+      ]
+    }
+  ]
+}
